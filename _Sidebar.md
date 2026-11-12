@@ -1,6 +1,6 @@
 ### ⚖️ WikiLaw
 
-- [🏠 Início](Home)
+- [Início](Home)
 - [1. Documentação Básica de Sistema](1.-Documentação-Básica-de-Sistema)
 - [2. Padrões de Desenvolvimento](2.-Padrões-de-Desenvolvimento)
 - [3. Documentação de Produto](3.-Documentação-de-Produto)
