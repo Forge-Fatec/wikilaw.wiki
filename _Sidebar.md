@@ -1,0 +1,17 @@
+### ⚖️ WikiLaw
+
+- [🏠 Início](Home)
+- [1. Documentação Básica de Sistema](1.-Documentação-Básica-de-Sistema)
+- [2. Padrões de Desenvolvimento](2.-Padrões-de-Desenvolvimento)
+- [3. Documentação de Produto](3.-Documentação-de-Produto)
+- [4. Documentação das Sprints](4.-Documentação-das-Sprints)
+- [5. Funções da equipe](5.-Funções-da-equipe)
+- [6. Acordos da equipe](6.-Acordos-da-equipe)
+- [7. Histórico de penalidades](7.-Histórico-de-penalidades)
+- [8. Ambiente de desenvolvimento](8.-Ambiente-de-desenvolvimento)
+- [9. CI](9.-CI)
+- [10. Busca e Inteligência Artificial](10.-Busca-e-Inteligência-Artificial)
+- [11. Histórico de Conversa com Cliente](11.-Histórico-de-Conversa-com-Cliente)
+- [12. DevOps](12.-DevOps)
+- [13. Instruções de setup do deploy](13.-Instruções-de-setup-do-deploy)
+- [14. QA](14.-QA)
