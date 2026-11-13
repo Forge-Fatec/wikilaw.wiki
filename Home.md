@@ -31,5 +31,7 @@ O WikiLaw é uma plataforma de pesquisa jurídica que reúne, em um único acerv
 | 9 | [Busca e Inteligência Artificial](9.-Busca-e-Inteligência-Artificial) | Embeddings, busca vetorial, busca de documentos e análise com IA |
 | 10 | [Histórico de Conversa com Cliente](10.-Histórico-de-Conversa-com-Cliente) | Registro das reuniões com o cliente |
 | 11 | [DevOps](11.-DevOps) | Fluxo DevOps por etapa: Req Track, versionamento, CI, BD, testes, [QA](11.-DevOps#6%EF%B8%8F%E2%83%A3-qa), docs, [deploy](11.-DevOps#8%EF%B8%8F%E2%83%A3-deploy-autom%C3%A1tico) e monitoramento |
+| 12 | [Visão do Projeto](12.-Visão-do-Projeto) | Estrutura, ferramentas e o porquê de cada uma, coleta e tratamento de dados, gargalos, escalabilidade e continuidade |
+| 13 | [Contrato e Operação](13.-Contrato-e-Operação) | Responsabilidades antes e depois da entrega, processo para lidar com problemas e contrato com o cliente final |
 
 👉 Navegue também pelo menu lateral para explorar todo o conteúdo!
