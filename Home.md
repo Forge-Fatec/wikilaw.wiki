@@ -1,6 +1,6 @@
 # 👋 Bem-vindo à Wiki do WikiLaw
 
-Esta wiki é o centro de documentação colaborativa do projeto **WikiLaw**, desenvolvido pela equipe **Forge** na FATEC. Aqui você encontra a arquitetura do sistema, os padrões da equipe, a documentação das sprints e os guias de ambiente, DevOps (incluindo CI), deploy e QA.
+Esta wiki é o centro de documentação colaborativa do projeto **WikiLaw**, desenvolvido pela equipe **Forge** na FATEC. Aqui você encontra a arquitetura do sistema, os padrões da equipe, a documentação das sprints e os guias de ambiente e o fluxo DevOps (CI, testes, QA, deploy e monitoramento).
 
 ## ⚖️ Sobre o projeto
 
@@ -28,9 +28,8 @@ O WikiLaw é uma plataforma de pesquisa jurídica que reúne, em um único acerv
 | 6 | [Acordos da equipe](6.-Acordos-da-equipe) | Regras de convivência, carga horária e comunicação |
 | 7 | [Histórico de penalidades](7.-Histórico-de-penalidades) | Registro de strikes |
 | 8 | [Ambiente de desenvolvimento](8.-Ambiente-de-desenvolvimento) | Como subir o projeto localmente |
-| 10 | [Busca e Inteligência Artificial](10.-Busca-e-Inteligência-Artificial) | Embeddings, busca vetorial, busca de documentos e análise com IA |
-| 11 | [Histórico de Conversa com Cliente](11.-Histórico-de-Conversa-com-Cliente) | Registro das reuniões com o cliente |
-| 12 | [DevOps](12.-DevOps) | Fluxo DevOps por etapa: Req Track, versionamento, CI, BD, testes, QA, docs, [deploy](12.-DevOps#8%EF%B8%8F%E2%83%A3-deploy-autom%C3%A1tico) e monitoramento |
-| 14 | [QA](14.-QA) | Estratégia de testes e qualidade |
+| 9 | [Busca e Inteligência Artificial](9.-Busca-e-Inteligência-Artificial) | Embeddings, busca vetorial, busca de documentos e análise com IA |
+| 10 | [Histórico de Conversa com Cliente](10.-Histórico-de-Conversa-com-Cliente) | Registro das reuniões com o cliente |
+| 11 | [DevOps](11.-DevOps) | Fluxo DevOps por etapa: Req Track, versionamento, CI, BD, testes, [QA](11.-DevOps#6%EF%B8%8F%E2%83%A3-qa), docs, [deploy](11.-DevOps#8%EF%B8%8F%E2%83%A3-deploy-autom%C3%A1tico) e monitoramento |
 
 👉 Navegue também pelo menu lateral para explorar todo o conteúdo!
