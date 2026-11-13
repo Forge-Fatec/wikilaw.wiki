@@ -13,5 +13,4 @@
 - [10. Busca e Inteligência Artificial](10.-Busca-e-Inteligência-Artificial)
 - [11. Histórico de Conversa com Cliente](11.-Histórico-de-Conversa-com-Cliente)
 - [12. DevOps](12.-DevOps)
-- [13. Instruções de setup do deploy](13.-Instruções-de-setup-do-deploy)
 - [14. QA](14.-QA)
