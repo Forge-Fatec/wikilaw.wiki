@@ -14,3 +14,4 @@
 - [11. DevOps](11.-DevOps)
 - [12. Visão do Projeto](12.-Visão-do-Projeto)
 - [13. Contrato e Operação](13.-Contrato-e-Operação)
+- [14. Rastreabilidade de Requisitos](14.-Rastreabilidade-de-Requisitos)
