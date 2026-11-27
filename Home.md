@@ -34,5 +34,6 @@ O WikiLaw é uma plataforma de pesquisa jurídica que reúne, em um único acerv
 | 12 | [Visão do Projeto](12.-Visão-do-Projeto) | Estrutura, ferramentas e o porquê de cada uma, coleta e tratamento de dados, gargalos, escalabilidade e continuidade |
 | 13 | [Contrato e Operação](13.-Contrato-e-Operação) | Responsabilidades antes e depois da entrega, processo para lidar com problemas e contrato com o cliente final |
 | 14 | [Rastreabilidade de Requisitos](14.-Rastreabilidade-de-Requisitos) | Relação entre RF01–RF13, user stories do README e tasks no Jira |
+| 15 | [Infraestrutura e Testes em VMs](15.-Infraestrutura-e-Testes-em-VMs) | Configurações medidas, carga com 30 sessões, prints reais, relatório Word e orçamento |
 
 👉 Navegue também pelo menu lateral para explorar todo o conteúdo!

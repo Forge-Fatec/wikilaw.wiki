@@ -1,0 +1,155 @@
+{
+  "phase": "vm30-python1024",
+  "started": "2026-11-27T00:39:58.084Z",
+  "baseURL": "http://127.0.0.1:13010",
+  "scope": "Three independent VirtualBox Ubuntu VMs. Synthetic 1000 decisions, 32 indexed chunks; approximately 11 MB, not 5 TB. External imports and Gemini disabled. No swap.",
+  "runs": [
+    {
+      "before": [
+        {
+          "name": "WikiLaw-VM-front",
+          "role": "front",
+          "vbox": [
+            "memory=512\r",
+            "cpus=2\r",
+            "VMState=\"running\"\r"
+          ],
+          "guest": "MemTotal:         449668 kB\nMemFree:           16724 kB\nMemAvailable:     274688 kB\nBuffers:            7732 kB\nCached:           247400 kB\nSwapCached:            0 kB\nActive:           108044 kB\nInactive:         227376 kB\nActive(anon):      29208 kB\nInactive(anon):    51964 kB\nActive(file):      78836 kB\nInactive(file):   175412 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:               764 kB\nWriteback:             0 kB\nAnonPages:         80312 kB\nMapped:           132812 kB\nShmem:               880 kB\nKReclaimable:      14972 kB\nSlab:              51968 kB\nSReclaimable:      14972 kB\nSUnreclaim:        36996 kB\nKernelStack:        2496 kB\nPageTables:         2928 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:      224832 kB\nCommitted_AS:     616680 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       17284 kB\nVmallocChunk:          0 kB\nPercpu:              952 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:       87304 kB\nDirectMap2M:      417792 kB\nVMSTAT\npswpin 0\npswpout 0\noom_kill 0\nDOCKER\nfrontend 8.598MiB / 32MiB 0.00%\nDISK\nFilesystem       1B-blocks       Used   Available Use% Mounted on\n/dev/sda1      32162967552 1417547776 30728642560   5% /\nSTATE\n/frontend OOM=false Restart=0 State=running\n"
+        },
+        {
+          "name": "WikiLaw-VM-back",
+          "role": "back",
+          "vbox": [
+            "memory=2048\r",
+            "cpus=2\r",
+            "VMState=\"running\"\r"
+          ],
+          "guest": "MemTotal:        1995648 kB\nMemFree:           89900 kB\nMemAvailable:     566692 kB\nBuffers:           19664 kB\nCached:           527056 kB\nSwapCached:            0 kB\nActive:           272796 kB\nInactive:        1402844 kB\nActive(anon):      84792 kB\nInactive(anon):  1045108 kB\nActive(file):     188004 kB\nInactive(file):   357736 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:               764 kB\nWriteback:             0 kB\nAnonPages:       1128976 kB\nMapped:           363720 kB\nShmem:               976 kB\nKReclaimable:     118908 kB\nSlab:             172388 kB\nSReclaimable:     118908 kB\nSUnreclaim:        53480 kB\nKernelStack:        4432 kB\nPageTables:         6180 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:      997824 kB\nCommitted_AS:    2438068 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       18952 kB\nVmallocChunk:          0 kB\nPercpu:             1024 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:      107784 kB\nDirectMap2M:     1970176 kB\nVMSTAT\npswpin 0\npswpout 0\noom_kill 0\nDOCKER\nbackend 338.9MiB / 384MiB 0.61%\nembeddings 762.1MiB / 1GiB 0.07%\nDISK\nFilesystem       1B-blocks       Used   Available Use% Mounted on\n/dev/sda1      32162967552 5329833984 26816356352  17% /\nSTATE\n/backend OOM=false Restart=0 State=running\n/embeddings OOM=false Restart=0 State=running\n"
+        },
+        {
+          "name": "WikiLaw-VM-db",
+          "role": "db",
+          "vbox": [
+            "memory=512\r",
+            "cpus=2\r",
+            "VMState=\"running\"\r"
+          ],
+          "guest": "MemTotal:         449668 kB\nMemFree:            5464 kB\nMemAvailable:     216016 kB\nBuffers:            4600 kB\nCached:           210568 kB\nSwapCached:            0 kB\nActive:           163812 kB\nInactive:         177836 kB\nActive(anon):     108704 kB\nInactive(anon):    29692 kB\nActive(file):      55108 kB\nInactive(file):   148144 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:               772 kB\nWriteback:             0 kB\nAnonPages:        126596 kB\nMapped:            87680 kB\nShmem:             11884 kB\nKReclaimable:      18556 kB\nSlab:              56268 kB\nSReclaimable:      18556 kB\nSUnreclaim:        37712 kB\nKernelStack:        2560 kB\nPageTables:         4864 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:      224832 kB\nCommitted_AS:     648416 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       17044 kB\nVmallocChunk:          0 kB\nPercpu:              928 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:       85256 kB\nDirectMap2M:      419840 kB\nVMSTAT\npswpin 0\npswpout 0\noom_kill 0\nDOCKER\npostgres 73.77MiB / 128MiB 0.34%\nDISK\nFilesystem       1B-blocks       Used   Available Use% Mounted on\n/dev/sda1      32162967552 2192805888 29953384448   7% /\nSTATE\n/postgres OOM=false Restart=0 State=running\n"
+        }
+      ],
+      "tests": [
+        {
+          "kind": "static",
+          "concurrency": 30,
+          "elapsedMs": 1498,
+          "requests": 90,
+          "ok": 90,
+          "failed": 0,
+          "p50ms": 273,
+          "p95ms": 1113,
+          "maxms": 1122,
+          "errors": []
+        },
+        {
+          "kind": "text",
+          "concurrency": 30,
+          "elapsedMs": 5583,
+          "requests": 90,
+          "ok": 90,
+          "failed": 0,
+          "p50ms": 931,
+          "p95ms": 3740,
+          "maxms": 3919,
+          "errors": []
+        },
+        {
+          "kind": "vector",
+          "concurrency": 30,
+          "elapsedMs": 2681,
+          "requests": 30,
+          "ok": 30,
+          "failed": 0,
+          "p50ms": 1542,
+          "p95ms": 2645,
+          "maxms": 2680,
+          "errors": []
+        },
+        {
+          "kind": "vector-30-repeat",
+          "concurrency": 30,
+          "elapsedMs": 25355,
+          "requests": 300,
+          "ok": 300,
+          "failed": 0,
+          "p50ms": 2468,
+          "p95ms": 2948,
+          "maxms": 4404,
+          "errors": []
+        }
+      ],
+      "after": [
+        {
+          "name": "WikiLaw-VM-front",
+          "role": "front",
+          "vbox": [
+            "memory=512\r",
+            "cpus=2\r",
+            "VMState=\"running\"\r"
+          ],
+          "guest": "MemTotal:         449668 kB\nMemFree:           15348 kB\nMemAvailable:     269816 kB\nBuffers:            7008 kB\nCached:           244616 kB\nSwapCached:            0 kB\nActive:           111304 kB\nInactive:         223196 kB\nActive(anon):      31800 kB\nInactive(anon):    51964 kB\nActive(file):      79504 kB\nInactive(file):   171232 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:               252 kB\nWriteback:             0 kB\nAnonPages:         82932 kB\nMapped:           132160 kB\nShmem:               888 kB\nKReclaimable:      14988 kB\nSlab:              52480 kB\nSReclaimable:      14988 kB\nSUnreclaim:        37492 kB\nKernelStack:        2496 kB\nPageTables:         2860 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:      224832 kB\nCommitted_AS:     616752 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       17284 kB\nVmallocChunk:          0 kB\nPercpu:              976 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:       87304 kB\nDirectMap2M:      417792 kB\nVMSTAT\npswpin 0\npswpout 0\noom_kill 0\nDOCKER\nfrontend 8.797MiB / 32MiB 0.00%\nDISK\nFilesystem       1B-blocks       Used   Available Use% Mounted on\n/dev/sda1      32162967552 1417682944 30728507392   5% /\nSTATE\n/frontend OOM=false Restart=0 State=running\n"
+        },
+        {
+          "name": "WikiLaw-VM-back",
+          "role": "back",
+          "vbox": [
+            "memory=2048\r",
+            "cpus=2\r",
+            "VMState=\"running\"\r"
+          ],
+          "guest": "MemTotal:        1995648 kB\nMemFree:           65960 kB\nMemAvailable:     519544 kB\nBuffers:           15604 kB\nCached:           508796 kB\nSwapCached:            0 kB\nActive:           315432 kB\nInactive:        1368768 kB\nActive(anon):     118268 kB\nInactive(anon):  1042516 kB\nActive(file):     197164 kB\nInactive(file):   326252 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:               428 kB\nWriteback:             0 kB\nAnonPages:       1159852 kB\nMapped:           361504 kB\nShmem:               976 kB\nKReclaimable:     118024 kB\nSlab:             171944 kB\nSReclaimable:     118024 kB\nSUnreclaim:        53920 kB\nKernelStack:        5104 kB\nPageTables:         6396 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:      997824 kB\nCommitted_AS:    2708360 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       19624 kB\nVmallocChunk:          0 kB\nPercpu:             1024 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:      107784 kB\nDirectMap2M:     1970176 kB\nVMSTAT\npswpin 0\npswpout 0\noom_kill 0\nDOCKER\nbackend 353.3MiB / 384MiB 0.20%\nembeddings 782.7MiB / 1GiB 0.55%\nDISK\nFilesystem       1B-blocks       Used   Available Use% Mounted on\n/dev/sda1      32162967552 5329952768 26816237568  17% /\nSTATE\n/backend OOM=false Restart=0 State=running\n/embeddings OOM=false Restart=0 State=running\n"
+        },
+        {
+          "name": "WikiLaw-VM-db",
+          "role": "db",
+          "vbox": [
+            "memory=512\r",
+            "cpus=2\r",
+            "VMState=\"running\"\r"
+          ],
+          "guest": "MemTotal:         449668 kB\nMemFree:           12536 kB\nMemAvailable:     211240 kB\nBuffers:            2388 kB\nCached:           200964 kB\nSwapCached:            0 kB\nActive:           169304 kB\nInactive:         165084 kB\nActive(anon):     103972 kB\nInactive(anon):    38992 kB\nActive(file):      65332 kB\nInactive(file):   126092 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:               152 kB\nWriteback:             0 kB\nAnonPages:        131200 kB\nMapped:            79740 kB\nShmem:             11876 kB\nKReclaimable:      18536 kB\nSlab:              56280 kB\nSReclaimable:      18536 kB\nSUnreclaim:        37744 kB\nKernelStack:        2560 kB\nPageTables:         4892 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:      224832 kB\nCommitted_AS:     650872 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       17044 kB\nVmallocChunk:          0 kB\nPercpu:              928 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:       85256 kB\nDirectMap2M:      419840 kB\nVMSTAT\npswpin 0\npswpout 0\noom_kill 0\nDOCKER\npostgres 75.52MiB / 128MiB 0.12%\nDISK\nFilesystem       1B-blocks       Used   Available Use% Mounted on\n/dev/sda1      32162967552 2192809984 29953380352   7% /\nSTATE\n/postgres OOM=false Restart=0 State=running\n"
+        }
+      ]
+    }
+  ],
+  "allRequestsPassed": true,
+  "finished": "2026-11-27T00:40:51.387Z",
+  "memorySummary": [
+    {
+      "role": "front",
+      "samples": 53,
+      "totalGuestMiB": 439.12890625,
+      "peakUsedEstimateMiB": 185.015625,
+      "minimumAvailableMiB": 254.11328125,
+      "maxSwapUsedMiB": 0.0,
+      "oomKillDelta": 0
+    },
+    {
+      "role": "back",
+      "samples": 55,
+      "totalGuestMiB": 1948.875,
+      "peakUsedEstimateMiB": 1447.265625,
+      "minimumAvailableMiB": 501.609375,
+      "maxSwapUsedMiB": 0.0,
+      "oomKillDelta": 0
+    },
+    {
+      "role": "db",
+      "samples": 60,
+      "totalGuestMiB": 439.12890625,
+      "peakUsedEstimateMiB": 245.91796875,
+      "minimumAvailableMiB": 193.2109375,
+      "maxSwapUsedMiB": 0.0,
+      "oomKillDelta": 0
+    }
+  ]
+}
